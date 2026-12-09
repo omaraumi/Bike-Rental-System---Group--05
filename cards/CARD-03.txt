@@ -1,0 +1,23 @@
+CARD ID: CARD-03
+TASK TITLE: Bike Search & Filter
+PROJECT: Bike Rental System
+ASSIGNED MEMBER: Ulfat Sumaitah
+
+RELATED USER STORY: US-03
+
+FEATURE BRANCH: feature/bike-catalogue
+
+TASK DESCRIPTION:
+Implement bike search and filtering functionality.
+
+TASK CHECKLIST:
+1. Add keyword search.
+2. Add category filter.
+3. Add availability filter.
+4. Display matching results.
+5. Handle empty search results.
+
+DEFINITION OF DONE:
+Bike search and filtering functions are implemented, tested and reviewed. Related files are committed and pushed to GitHub.
+
+STATUS: To Do
