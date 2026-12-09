@@ -1,0 +1,22 @@
+CARD ID: CARD-02
+TASK TITLE: Bike Catalogue & Details
+PROJECT: Bike Rental System
+ASSIGNED MEMBER: Ulfat Sumaitah
+
+RELATED USER STORY: US-02
+
+FEATURE BRANCH: feature/bike-catalogue
+
+TASK DESCRIPTION:
+Develop the bike catalogue to display available bikes, their models, categories, rental rates and specifications.
+
+TASK CHECKLIST:
+1. Create bike listing interface.
+2. Display bike information.
+3. Create bike details view.
+4. Verify bike information display.
+
+DEFINITION OF DONE:
+The bike catalogue and details section are completed, tested and reviewed. Related files are committed and pushed to GitHub.
+
+STATUS: To Do
