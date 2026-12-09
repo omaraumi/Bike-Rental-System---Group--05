@@ -1,0 +1,22 @@
+CARD ID: CARD-04
+TASK TITLE: Bike Availability Check
+PROJECT: Bike Rental System
+ASSIGNED MEMBER: Fariba Sultana Orpi
+
+RELATED USER STORY: US-04
+
+FEATURE BRANCH: feature/booking-availability
+
+TASK DESCRIPTION:
+Develop the rental date selection and availability checking functionality.
+
+TASK CHECKLIST:
+1. Add rental start date.
+2. Add rental end date.
+3. Check bike availability.
+4. Prevent conflicting confirmed bookings.
+
+DEFINITION OF DONE:
+Rental date selection and bike availability checking functions are completed, tested and reviewed. Related files are committed and pushed to GitHub.
+
+STATUS: To Do
