@@ -1,7 +1,7 @@
 CARD ID: CARD-06
 TASK TITLE: My Bookings & History
 PROJECT: Bike Rental System
-ASSIGNED MEMBER: Azizur Raahim
+ASSIGNED MEMBER: MD. Omar Faruk Aumi
 
 RELATED USER STORY: US-06
 
