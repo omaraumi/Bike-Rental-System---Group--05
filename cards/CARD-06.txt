@@ -1,0 +1,23 @@
+CARD ID: CARD-06
+TASK TITLE: My Bookings & History
+PROJECT: Bike Rental System
+ASSIGNED MEMBER: Azizur Raahim
+
+RELATED USER STORY: US-06
+
+FEATURE BRANCH: feature/admin-rental-management
+
+TASK DESCRIPTION:
+Develop the customer booking management section.
+
+TASK CHECKLIST:
+1. Display current bookings.
+2. Display booking status.
+3. Display previous rental history.
+4. Add booking cancellation option.
+5. Verify customer-specific booking access.
+
+DEFINITION OF DONE:
+The customer booking management section is completed, tested and reviewed. Related files are committed and pushed to GitHub.
+
+STATUS: To Do
