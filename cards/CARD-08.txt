@@ -1,0 +1,23 @@
+CARD ID: CARD-08
+TASK TITLE: Admin Operations
+PROJECT: Bike Rental System
+ASSIGNED MEMBER: MD. Omar Faruk Aumi
+
+RELATED USER STORY: US-08
+
+FEATURE BRANCH: feature/admin-operations
+
+TASK DESCRIPTION:
+Develop the administrator management functions.
+
+TASK CHECKLIST:
+1. Create Admin Dashboard.
+2. Add bike management.
+3. Edit and deactivate bike records.
+4. Review booking requests.
+5. Manage payment and return records.
+
+DEFINITION OF DONE:
+The administrator management functions are completed, tested and reviewed. Related files are committed and pushed to GitHub.
+
+STATUS: To Do
