@@ -1,0 +1,18 @@
+Card ID: CARD-01
+Title: User Registration and Login
+Assigned Member: MD. OMAR FARUK AUMI
+
+Description:
+Develop the customer registration and login functionality for the Bike Rental System.
+
+Tasks:
+- Create a registration interface.
+- Create a login interface.
+- Validate user input.
+- Provide appropriate success and error messages.
+
+Definition of Done:
+- Users can register with valid information.
+- Registered users can log in.
+- Invalid input is handled appropriately.
+- The feature is tested before submission.
