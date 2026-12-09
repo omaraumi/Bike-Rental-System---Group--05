@@ -1,0 +1,23 @@
+CARD ID: CARD-07
+TASK TITLE: Payment & Return Management
+PROJECT: Bike Rental System
+ASSIGNED MEMBER: Ulfat Sumaitah
+
+RELATED USER STORY: US-07
+
+FEATURE BRANCH: feature/admin-rental-management
+
+TASK DESCRIPTION:
+Implement payment record and bike return management.
+
+TASK CHECKLIST:
+1. Display payment amount.
+2. Record payment method and status.
+3. Record actual return date.
+4. Record bike condition.
+5. Update return and availability status.
+
+DEFINITION OF DONE:
+Payment recording and bike return management functions are completed, tested and reviewed. Related files are committed and pushed to GitHub.
+
+STATUS: To Do
