@@ -1,0 +1,23 @@
+CARD ID: CARD-05
+TASK TITLE: Booking & Rental Charge
+PROJECT: Bike Rental System
+ASSIGNED MEMBER: Fariba Sultana Orpi
+
+RELATED USER STORY: US-05
+
+FEATURE BRANCH: feature/booking-availability
+
+TASK DESCRIPTION:
+Implement the bike booking process and rental charge calculation.
+
+TASK CHECKLIST:
+1. Create booking request.
+2. Save selected bike and rental period.
+3. Calculate estimated rental charge.
+4. Generate booking reference.
+5. Display booking status.
+
+DEFINITION OF DONE:
+The booking process and rental charge calculation are completed, tested and reviewed. Related files are committed and pushed to GitHub.
+
+STATUS: To Do
