@@ -34,3 +34,21 @@ This is a documentation-based test plan.
 
 Actual application testing requires the implemented application.
 
+
+
+\## Release Approval Rule
+
+
+
+The feature must not be approved for release
+
+until all required test cases have been executed
+
+and passed successfully.
+
+
+
+Test cases marked as Not Executed must be
+
+completed before release approval.
+
